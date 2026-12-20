@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:07111f,100:063b32&height=200&section=header&text=AKSHIT%20KATHURIA&fontSize=42&fontColor=00ff9c&animation=twinkling&fontAlignY=38&desc=BREAK%20%26%20TRACE%20%2F%20SECURITY%20LABS&descAlignY=58&descColor=9af0c5" alt="Akshit Kathuria — Break and Trace security labs" />
+<img src="./banner.svg" alt="Akshit Kathuria — Break and Trace security labs" />
 
 `Consulting Engineer @ Cisco` · `CCNP Security` · `DevNet Associate`
 

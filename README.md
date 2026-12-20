@@ -1,44 +1,24 @@
-<div align="center">
+## Akshit Kathuria
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:07111f,100:063b32&height=200&section=header&text=AKSHIT%20KATHURIA&fontSize=42&fontColor=00ff9c&animation=twinkling&fontAlignY=38&desc=NETWORK%20AUTOMATION%20%2F%20SECURITY%20VALIDATION&descAlignY=58&descColor=9af0c5" alt="Akshit Kathuria — network automation and security validation" />
+I validate network designs for a living, and take systems apart in a lab to see how they fail.
 
-`Consulting Engineer @ Cisco` · `CCNP Security` · `DevNet Associate`
+Consulting Engineer at Cisco · CCNP Security · Cisco DevNet Associate
 
-[LinkedIn](https://www.linkedin.com/in/akshit-kathuria/) · [Projects](#selected-tools)
+My security labs and writeups live at **[Break & Trace](https://breakandtrace.com)**: web vulnerabilities, digital forensics, malware analysis, and how AI coding agents handle secrets.
 
-</div>
+### Recent writeups
 
-```console
-$ whoami
-Akshit Kathuria
+- [My AI Agent Leaked My API Keys While Trying to Redact Them](https://breakandtrace.com/posts/when-an-ai-agents-redaction-silently-fails/)
+- [Testing Honeytokens Against AI Coding Agents](https://breakandtrace.com/posts/testing-honeytokens-against-ai-coding-agents/)
+- [From File Upload to Remote Code Execution](https://breakandtrace.com/posts/file-upload-to-rce/)
 
-$ focus
-network test automation | security validation | practical AI
-```
+### Things I've built
 
-## `./about`
-
-I build reliable test workflows for complex network systems. My work brings together Python, Robot Framework, and enterprise networking, with a focus on making validation repeatable.
-
-## `./selected-tools`
-
-| Repository | Purpose |
+| Repository | What it does |
 |:--|:--|
-| [AI Workbench](https://github.com/ak-debug/ai-workbench) | Practical building blocks for AI-assisted work |
-| [LG webOS Toolkit](https://github.com/ak-debug/lg-webos-toolkit) | Community toolkit and guides for LG webOS TVs |
-| [Network Scanner](https://github.com/ak-debug/Network_Scanner) | Python and Scapy network discovery utility |
-| [Packet Sniffer](https://github.com/ak-debug/Packet_Sniffer) | Capture and inspect network traffic |
+| [ai-workbench](https://github.com/ak-debug/ai-workbench) | Reusable AI agent skills, tools and plugins |
+| [resume-agent-kit](https://github.com/ak-debug/resume-agent-kit) | A resume workflow for AI coding agents that doesn't invent facts |
 
-## `./stack`
+Everything I test is in an isolated lab or against deliberately vulnerable, legally provided targets.
 
-`Python` · `Robot Framework` · `Cisco CXTA / CXTM` · `Scapy` · `Enterprise Networking` · `Security Validation`
-
-## `./now`
-
-- Exploring practical AI-assisted engineering workflows
-
-<div align="center">
-
-`curious by default · secure by design`
-
-</div>
+[breakandtrace.com](https://breakandtrace.com) · [LinkedIn](https://www.linkedin.com/in/akshit-kathuria/) · [akshit@breakandtrace.com](mailto:akshit@breakandtrace.com)

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.svg" alt="Akshit Kathuria — Break and Trace security labs" />
+<img src="./header.svg" alt="Akshit Kathuria — Break and Trace security labs" />
 
 `Consulting Engineer @ Cisco` · `CCNP Security` · `DevNet Associate`
 
